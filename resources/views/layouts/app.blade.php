@@ -51,11 +51,14 @@
             border-color: #800000;
         }
     </style>
+    @viteReactRefresh
+    @vite(['resources/css/app.css', 'resources/js/app.jsx'])
 </head>
 
 <body
     class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 selection:bg-primary selection:text-white">
     <div class="relative flex min-h-screen flex-col overflow-x-hidden glossy-gradient hero-pattern">
+        @include('components.dotted-surface')
         <!-- Top Navigation -->
         @include('components.navbar')
 

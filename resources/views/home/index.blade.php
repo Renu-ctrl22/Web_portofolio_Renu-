@@ -5,13 +5,12 @@
     <section class="flex min-h-[70vh] flex-col items-center justify-center px-6 py-20 text-center">
         <div class="max-w-4xl space-y-8">
             <h1 class="text-5xl md:text-7xl font-black tracking-tight text-white leading-[1.1]">
-                Web Developer &amp; <br />
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-red-400">Informatics
+                Web Developer &amp; <br /><span class=>Informatics
                     Student</span>
             </h1>
             <p class="mx-auto max-w-2xl text-lg md:text-xl text-slate-400 font-light leading-relaxed">
-                Building digital experiences at the intersection of complex code and information science. I create
-                functional, beautiful, and user-centric web applications with precision.
+                Building modern digital experiences through clean, maintainable code and strong problem-solving skills. As a Junior Web Developer, I focus on developing responsive,
+                user-friendly, and efficient web applications while continuously learning and improving my technical expertise.
             </p>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
                 <a href="#projects"
@@ -42,8 +41,9 @@
                 </div>
                 <h3 class="mb-3 text-xl font-bold text-white">Frontend Development</h3>
                 <p class="text-sm leading-relaxed text-slate-400">
-                    Crafting responsive, high-performance interfaces using modern frameworks like React, Vue, and Tailwind
-                    CSS.
+                    
+                   Mengembangkan antarmuka pengguna yang responsif, interaktif, dan berkinerja tinggi menggunakan framework modern seperti React, Vue, dan Tailwind CSS 
+                   dengan pendekatan yang terstruktur dan berorientasi pada pengalaman pengguna. CSS.
                 </p>
             </div>
             <!-- Backend -->
@@ -54,7 +54,8 @@
                 </div>
                 <h3 class="mb-3 text-xl font-bold text-white">Backend Systems</h3>
                 <p class="text-sm leading-relaxed text-slate-400">
-                    Designing scalable APIs and database architectures with Node.js, Python, and PostgreSQL.
+                    Membangun sistem backend yang robust dan scalable dengan implementasi API 
+                    yang terstruktur serta desain database yang efisien menggunakan Node.js, Python, dan PostgreSQL.
                 </p>
             </div>
             <!-- Tools -->
@@ -65,87 +66,13 @@
                 </div>
                 <h3 class="mb-3 text-xl font-bold text-white">Tools &amp; DevOps</h3>
                 <p class="text-sm leading-relaxed text-slate-400">
-                    Optimizing workflow with Git, Docker, AWS, and modern CI/CD pipelines for seamless deployment.
+                    Mengoptimalkan alur kerja pengembangan melalui penggunaan Git, Docker, AWS, serta penerapan praktik CI/CD modern untuk memastikan proses deployment yang efisien, 
+                    terotomatisasi, dan andal.
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- Featured Projects -->
-    <section id="projects" class="bg-black/40 py-24">
-        <div class="mx-auto max-w-7xl px-6">
-            <div class="mb-16 flex items-end justify-between">
-                <div>
-                    <h2 class="text-4xl font-black text-white">Featured Projects</h2>
-                    <p class="mt-2 text-slate-400">Selected work from my engineering journey.</p>
-                </div>
-                <a class="group flex items-center gap-2 text-sm font-bold text-primary" href="#">
-                    All Projects
-                    <span
-                        class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </a>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Project 1 -->
-                <div
-                    class="project-card-glow group rounded-xl border border-primary/5 bg-background-dark overflow-hidden transition-all duration-300">
-                    <div class="aspect-video w-full overflow-hidden">
-                        <img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-                            alt="Dark abstract code editor interface"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuApoxBRoKys3HB5QdfPQD-6jWFAcobyT_LB6G6Mz-fqR5Vx-pMb8I0CSuNLTcLix0coJXKRH88PoB65f94um81PJobSyAtQ9ELXZy1hH7RYB981q8tO2IH28R4GRg_lE8cggEaLFJ8O1sLg-Q7FVym3ghjduoXI0B0hX7WAO6IBbDSSLp8tnfaEzZ0UfcV19M3_vjmShxq88Vo2O3NaesaGtU2IQL82XuVu7pSMBbDDst66HjDDYGTvrU73oX5L4VaGZWwdQPKBlw8" />
-                    </div>
-                    <div class="p-6">
-                        <div class="flex gap-2 mb-4">
-                            <span
-                                class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded">React</span>
-                            <span
-                                class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded">Node.js</span>
-                        </div>
-                        <h4 class="text-xl font-bold text-white mb-2">Nexus Analytics Platform</h4>
-                        <p class="text-sm text-slate-400 mb-6">Real-time data visualization dashboard for complex datasets.
-                        </p>
-                    </div>
-                </div>
-                <!-- Project 2 -->
-                <div
-                    class="project-card-glow group rounded-xl border border-primary/5 bg-background-dark overflow-hidden transition-all duration-300">
-                    <div class="aspect-video w-full overflow-hidden">
-                        <img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-                            alt="Blue and red server rack lights"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjNs9o0wP_MoExovjAmniHVPwBGvH_heoezxPdNfcLKq6XT08dWbRS4xxLnsQucSP05rkrOpNHn0uMvzsombHmKA3-JOy8DOeJf78A1VvjJjpQCUKdOFOzUu3UGB9-6ueqE2StmLu0t_UQMMvvxJWwIzEZ5zHp_vPHOJtHhfNwKpbZgWCVnGJl_8Xvck5n083HrccMR2WGSO9PaQFWJhTD0Kn6v_BDIbHIdlqm0TgA0R_Wrz53gwOVTr4m-cWHU17Wk4dU9dK31_Q" />
-                    </div>
-                    <div class="p-6">
-                        <div class="flex gap-2 mb-4">
-                            <span
-                                class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded">Python</span>
-                            <span
-                                class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded">AWS</span>
-                        </div>
-                        <h4 class="text-xl font-bold text-white mb-2">Quantum API Gateway</h4>
-                        <p class="text-sm text-slate-400 mb-6">High-throughput microservices architecture with automated
-                            scaling.</p>
-                    </div>
-                </div>
-                <!-- Project 3 -->
-                <div
-                    class="project-card-glow group rounded-xl border border-primary/5 bg-background-dark overflow-hidden transition-all duration-300">
-                    <div class="aspect-video w-full overflow-hidden">
-                        <img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-                            alt="MacBook on a desk with code"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKqPgsEiSnThsgwDLm_Yarx6yAMKdhz2Oycq1EGnpktvZtCsXy07MmLToWUClQ0A0__mvFcbxnUeRGgiZjJOoyKQejcFNKABwlD2pupgMoyA9mPlRFCv6HrzAoKPQ0800JKqAw3l5Dq2UuFP9AFgElBaXU58iF9DQTZz1gjKXyvGLyWxdA6VkVVJ85Yy-2wJcVHBvOZkgGfsrNkH3AsMYkWbGPDZKwWJhdgRoTp1cSWP4KVfIx68b1GZV-kLtA1PrjifAZfGOfcZY" />
-                    </div>
-                    <div class="p-6">
-                        <div class="flex gap-2 mb-4">
-                            <span
-                                class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded">Next.js</span>
-                            <span
-                                class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded">Tailwind</span>
-                        </div>
-                        <h4 class="text-xl font-bold text-white mb-2">Portfolio Engine v2</h4>
-                        <p class="text-sm text-slate-400 mb-6">A modular CMS system designed for digital creators.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- React Services Section -->
+    <div id="react-home-root"></div>
 @endsection

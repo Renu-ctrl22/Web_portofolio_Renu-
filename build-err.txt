@@ -1,0 +1,24 @@
+
+> build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32m✓[39m 1 modules transformed.
+[31m✗[39m Build failed in 26ms
+[31merror during build:
+[31mresources/js/app.js (10:16): Expression expected[31m
+file: [36mC:/xampp/htdocs/Renu_Yodafly/resources/js/app.js:10:16[31m
+[33m
+ 8: if (homeRoot) {
+ 9:     const root = createRoot(homeRoot);
+10:     root.render(<Home />);
+                    ^
+11: }
+[31m
+    at getRollupError (file:///C:/xampp/htdocs/Renu_Yodafly/node_modules/rollup/dist/es/shared/parseAst.js:402:41)
+    at ParseError.initialise (file:///C:/xampp/htdocs/Renu_Yodafly/node_modules/rollup/dist/es/shared/node-entry.js:14465:28)
+    at convertNode (file:///C:/xampp/htdocs/Renu_Yodafly/node_modules/rollup/dist/es/shared/node-entry.js:16437:10)
+    at convertProgram (file:///C:/xampp/htdocs/Renu_Yodafly/node_modules/rollup/dist/es/shared/node-entry.js:15677:12)
+    at Module.setSource (file:///C:/xampp/htdocs/Renu_Yodafly/node_modules/rollup/dist/es/shared/node-entry.js:17392:24)
+    at async ModuleLoader.addModuleSource (file:///C:/xampp/htdocs/Renu_Yodafly/node_modules/rollup/dist/es/shared/node-entry.js:21497:13)[39m

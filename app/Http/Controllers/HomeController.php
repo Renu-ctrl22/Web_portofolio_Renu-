@@ -13,4 +13,12 @@ class HomeController extends Controller
     {
         return view('home.index');
     }
+
+    /**
+     * Display the contact page.
+     */
+    public function contact()
+    {
+        return view('contact.index');
+    }
 }
