@@ -22,7 +22,8 @@
                 <span
                     class="absolute bottom-0 left-0 w-0 h-[2px] bg-primary transition-all duration-300 group-hover:w-full"></span>
             </a>
-            <a class="text-sm font-medium text-white/90 hover:text-primary transition-all relative group py-1" href="#">
+            <a class="text-sm font-medium text-white/90 hover:text-primary transition-all relative group py-1"
+                href="{{ url('/about') }}">
                 About
                 <span
                     class="absolute bottom-0 left-0 w-0 h-[2px] bg-primary transition-all duration-300 group-hover:w-full"></span>

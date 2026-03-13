@@ -9,17 +9,19 @@
                     Student</span>
             </h1>
             <p class="mx-auto max-w-2xl text-lg md:text-xl text-slate-400 font-light leading-relaxed">
-                Building modern digital experiences through clean, maintainable code and strong problem-solving skills. As a Junior Web Developer, I focus on developing responsive,
-                user-friendly, and efficient web applications while continuously learning and improving my technical expertise.
+                Building modern digital experiences through clean, maintainable code and strong problem-solving skills. As a
+                Junior Web Developer, I focus on developing responsive,
+                user-friendly, and efficient web applications while continuously learning and improving my technical
+                expertise.
             </p>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
                 <a href="#projects"
                     class="w-full sm:w-auto bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg transition-all glow-button hover:scale-105 active:scale-95 inline-block">
                     View Projects
                 </a>
-                <a href="{{ url('/contact') }}"
+                <a href="{{ url('/about') }}"
                     class="w-full sm:w-auto border-2 border-primary text-primary hover:bg-primary/10 px-8 py-4 rounded-xl font-bold text-lg transition-all active:scale-95 inline-block">
-                    Contact Me
+                    About Me
                 </a>
             </div>
         </div>
@@ -41,9 +43,10 @@
                 </div>
                 <h3 class="mb-3 text-xl font-bold text-white">Frontend Development</h3>
                 <p class="text-sm leading-relaxed text-slate-400">
-                    
-                   Mengembangkan antarmuka pengguna yang responsif, interaktif, dan berkinerja tinggi menggunakan framework modern seperti React, Vue, dan Tailwind CSS 
-                   dengan pendekatan yang terstruktur dan berorientasi pada pengalaman pengguna. CSS.
+
+                    Mengembangkan antarmuka pengguna yang responsif, interaktif, dan berkinerja tinggi menggunakan framework
+                    modern seperti React, Vue, dan Tailwind CSS
+                    dengan pendekatan yang terstruktur dan berorientasi pada pengalaman pengguna. CSS.
                 </p>
             </div>
             <!-- Backend -->
@@ -54,7 +57,7 @@
                 </div>
                 <h3 class="mb-3 text-xl font-bold text-white">Backend Systems</h3>
                 <p class="text-sm leading-relaxed text-slate-400">
-                    Membangun sistem backend yang robust dan scalable dengan implementasi API 
+                    Membangun sistem backend yang robust dan scalable dengan implementasi API
                     yang terstruktur serta desain database yang efisien menggunakan Node.js, Python, dan PostgreSQL.
                 </p>
             </div>
@@ -66,7 +69,8 @@
                 </div>
                 <h3 class="mb-3 text-xl font-bold text-white">Tools &amp; DevOps</h3>
                 <p class="text-sm leading-relaxed text-slate-400">
-                    Mengoptimalkan alur kerja pengembangan melalui penggunaan Git, Docker, AWS, serta penerapan praktik CI/CD modern untuk memastikan proses deployment yang efisien, 
+                    Mengoptimalkan alur kerja pengembangan melalui penggunaan Git, Docker, AWS, serta penerapan praktik
+                    CI/CD modern untuk memastikan proses deployment yang efisien,
                     terotomatisasi, dan andal.
                 </p>
             </div>
